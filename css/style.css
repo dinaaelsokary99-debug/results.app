@@ -1,0 +1,17 @@
+body {
+    background-color: #cbd6e6;
+}
+
+h1 {
+    color: #200911;
+}
+
+.container {
+    max-width: 600px;
+}
+
+#studentsBox, #reportBox {
+    background-color: rgb(132, 147, 160);
+    border-radius: 8px;
+    padding: 10px;
+}

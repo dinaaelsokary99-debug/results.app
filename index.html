@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اداره نتائج الطلاب</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet"href="css/style.css">
+</head>
+<body>
+    <div class="container my-4">
+        <h1 class="text-center mb-4">اداره نتائج الطلاب</h1>
+        <div class="mb-3">
+    <label for="studentName" class="form-label">اسم الطالب</label>
+    <input type="text" id="studentName" class="form-control">
+</div>
+<div class="mb-3">
+    <label for="grade1" class="form-label">درجة المادة الأولى</label>
+    <input type="number" id="grade1" class="form-control">
+</div>
+<div class="mb-3">
+    <label for="grade2" class="form-label">درجة المادة الثانيه</label>
+    <input type="number" id="grade2" class="form-control">
+</div>
+<div class="mb-3">
+    <label for="grade3" class="form-label"> درجة المادة الثالثه</label>
+    <input type="number" id="grade3" class="form-control">
+</div>
+<div class="mb-3">
+    <label for="attendance" class="form-label">نسبه الحضور(%)</label>
+    <input type="number" id="attendance" class="form-control">
+</div>
+<button id="addBtn" class="btn btn-info">إضافة طالب</button>
+<button id="mercyBtn" class="btn btn-warning">حساب درجات الرأفه</button>
+<div id="errorBox" class="text-danger mt-3"></div>
+<div id="studentsBox" class="mt-3"></div>
+<div id="reportBox" class="mt-3"></div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
